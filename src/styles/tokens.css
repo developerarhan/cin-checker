@@ -1,38 +1,37 @@
-/* Design tokens for filesure.in CIN & LLPIN Checker */
+/* Dark theme design tokens for CIN & LLPIN Checker */
 
 :root {
-  /* Palette — neutral ink & surfaces (WCAG AA contrast >= 4.5:1) */
-  --color-bg: #f6f8fb;
-  --color-surface: #ffffff;
-  --color-surface-muted: #eef2f7;
-  --color-border: #d0d7e2;
-  --color-border-strong: #9aa5b5;
+  color-scheme: dark;
 
-  --color-text: #102033;
-  --color-text-secondary: #415167;
-  --color-text-muted: #5a697d;
+  /* Core palette (WCAG AA contrast >= 4.5:1) */
+  --color-bg: #0b0f19;
+  --color-surface: #141a26;
+  --color-surface-elevated: #1b2333;
+  --color-input-bg: #0f1420;
+  --color-border: #263043;
+  --color-border-strong: #374661;
 
-  /* Brand accent */
-  --color-accent: #144bb8;
-  --color-accent-hover: #0f3d99;
-  --color-accent-soft: #e8f0fe;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #a7b1c2;
+
+  /* Single accent color */
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-text: #60a5fa;
+  --color-accent-ring: rgba(37, 99, 235, 0.45);
 
   /* Semantic status (always paired with icon + text, never colour alone) */
-  --color-valid: #116b3b;
-  --color-valid-bg: #e7f6ee;
-  --color-valid-border: #8ec9a7;
+  --color-valid: #4ade80;
+  --color-valid-bg: #0f2419;
+  --color-valid-border: #24573b;
 
-  --color-invalid: #a3212d;
-  --color-invalid-bg: #fdecef;
-  --color-invalid-border: #e59ca4;
+  --color-invalid: #f87171;
+  --color-invalid-bg: #2a1519;
+  --color-invalid-border: #662e35;
 
-  --color-warning: #7d4e00;
-  --color-warning-bg: #fff6e5;
-  --color-warning-border: #e8c27a;
-
-  --color-info: #144bb8;
-  --color-info-bg: #eef4ff;
-  --color-info-border: #a6c1f5;
+  --color-warning: #fbbf24;
+  --color-warning-bg: #261e0f;
+  --color-warning-border: #634d1e;
 
   /* Typography */
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -42,11 +41,11 @@
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
-  --text-xl: 1.375rem;
-  --text-2xl: 1.75rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
 
   --leading-tight: 1.25;
-  --leading-normal: 1.5;
+  --leading-normal: 1.55;
 
   /* Spacing */
   --space-1: 0.25rem;
@@ -57,20 +56,18 @@
   --space-6: 1.5rem;
   --space-8: 2rem;
   --space-10: 2.5rem;
+  --space-12: 3rem;
 
   /* Radii */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.625rem;
-  --radius-lg: 0.875rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem; /* 12px cards */
   --radius-pill: 9999px;
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(16, 32, 51, 0.06);
-  --shadow-md: 0 4px 12px rgba(16, 32, 51, 0.08);
-
-  /* Focus ring */
-  --focus-ring: 0 0 0 3px rgba(20, 75, 184, 0.35);
+  /* Focus rings */
+  --focus-ring: 0 0 0 3px var(--color-accent-ring);
+  --focus-ring-invalid: 0 0 0 3px rgba(248, 113, 113, 0.35);
 
   /* Layout */
-  --container-max: 70rem;
+  --card-max: 42rem;
+  --container-max: 72rem;
 }
